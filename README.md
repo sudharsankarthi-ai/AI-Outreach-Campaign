@@ -61,16 +61,17 @@ AI-Outreach-Campaign/
 ## 📸 Screenshots
 
 ### Dashboard
+<img width="1915" height="1078" alt="Screenshot 2026-07-24 233427" src="https://github.com/user-attachments/assets/591c1f59-77e5-4e9c-a8fd-a98527279c34" />
 
-> *(Add dashboard screenshot here)*
 
 ### Generated Emails
 
-> *(Add generated email screenshot here)*
+<img width="1912" height="1000" alt="Screenshot 2026-07-24 232441" src="https://github.com/user-attachments/assets/86650443-c5df-4769-a2db-5892423b6c8a" />
+
 
 ### Campaign Report
 
-> *(Add campaign report screenshot here)*
+<img width="1672" height="940" alt="ChatGPT Image Jul 24, 2026, 11_28_27 PM" src="https://github.com/user-attachments/assets/6ece0f98-b9e9-4372-910c-f2a01e504cba" />
 
 ---
 
