@@ -134,6 +134,4 @@ This project is licensed under the MIT License.
 
 **Sudharsan K**
 
-MBA (Business Analytics) | B.Tech (Computer Science)
-
 GitHub: https://github.com/sudharsankarthi-ai
