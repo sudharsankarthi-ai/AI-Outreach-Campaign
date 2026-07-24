@@ -1,30 +1,32 @@
 # 📧 AI Outreach Campaign
 
-An AI-powered outreach email generator that creates personalized emails from CSV lead data using the Groq LLM API. The application features an interactive Streamlit dashboard for generating, reviewing, editing, and exporting outreach campaigns.
+An AI-powered outreach email generator built with **Python, Groq LLM, and Streamlit**. Upload lead data through a CSV file, generate personalized outreach emails using AI, review and edit them, and export campaign reports through an intuitive dashboard.
 
 ---
 
-## ✨ Features
+## 🚀 Features
 
-- Upload lead data via CSV
-- Generate personalized outreach emails with Groq LLM
-- Edit AI-generated emails before sending
-- Save generated emails
-- Campaign reporting
-- Progress tracking
-- Retry mechanism for API failures
-- Logging and error handling
-- Modern Streamlit dashboard
+- 📂 Upload lead data from CSV
+- 🤖 Generate personalized outreach emails using Groq LLM
+- ✏️ Review and edit AI-generated emails
+- 💾 Save generated emails locally
+- 📊 Campaign reporting and export
+- 📈 Progress tracking during generation
+- 🔄 Automatic retry mechanism for API failures
+- 📝 Logging and error handling
+- 🎨 Modern Streamlit dashboard
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-- Python
-- Streamlit
-- Groq API
-- Pandas
-- Python-dotenv
+| Technology | Purpose |
+|------------|---------|
+| Python | Core application |
+| Streamlit | Interactive web dashboard |
+| Groq API | AI email generation |
+| Pandas | CSV processing |
+| Python-dotenv | Environment variable management |
 
 ---
 
@@ -32,6 +34,7 @@ An AI-powered outreach email generator that creates personalized emails from CSV
 
 ```text
 AI-Outreach-Campaign/
+│
 ├── dashboard.py
 ├── app.py
 ├── config.py
@@ -41,7 +44,95 @@ AI-Outreach-Campaign/
 ├── campaign_report.py
 ├── logger.py
 ├── retry.py
+│
 ├── data/
-├── output/
 ├── logs/
+├── output/
+│
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── LICENSE
 └── README.md
+```
+
+---
+
+## 📸 Screenshots
+
+### Dashboard
+
+> *(Add dashboard screenshot here)*
+
+### Generated Emails
+
+> *(Add generated email screenshot here)*
+
+### Campaign Report
+
+> *(Add campaign report screenshot here)*
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sudharsankarthi-ai/AI-Outreach-Campaign.git
+cd AI-Outreach-Campaign
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Create a `.env` file:
+
+```env
+GROQ_API_KEY=your_api_key
+MODEL_NAME=llama-3.3-70b-versatile
+
+EMAIL_ADDRESS=your_email@gmail.com
+EMAIL_PASSWORD=your_app_password
+
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+
+DRY_RUN=True
+```
+
+Run the dashboard:
+
+```bash
+streamlit run dashboard.py
+```
+
+---
+
+## 🎯 Future Improvements
+
+- Gmail integration
+- Multiple LLM support
+- User authentication
+- Campaign analytics dashboard
+- PDF report export
+- Database integration
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Sudharsan K**
+
+MBA (Business Analytics) | B.Tech (Computer Science)
+
+GitHub: https://github.com/sudharsankarthi-ai
